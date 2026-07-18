@@ -1,6 +1,6 @@
 # Hi, I'm Mehrdad 👋
 
-I'm a robotics researcher based in Genova, Italy, working at the intersection of reinforcement learning, robot manipulation, and embodied AI — open to postdoc and industry roles across Europe.
+**Robotics Researcher · Reinforcement Learning, Manipulation & Embodied AI** — 📍 Genova, Italy · open to remote or relocation
 
 I did my PhD in robotics at the Italian Institute of Technology, supervised by Prof. Domenico Prattichizzo (degree from the University of Pisa). Most of it came down to a stubborn problem: getting robots to grasp things reliably when they've only seen a handful of examples to learn from — turns out that's much harder than it sounds. Along the way I picked up a visiting research stint at Idiap in Switzerland, an earlier internship back at IIT, and an M.Sc. in Mechatronics from Politecnico di Torino. Most recently, as a postdoc at CNR, I split my time between reinforcement learning for autonomous vehicle control and figuring out how well vision-language(-action) models actually hold up outside a demo reel.
 
@@ -22,9 +22,9 @@ What I like most is the full loop: design a controlled scenario, watch a learned
 
 Peer-reviewed work with international collaborators, in solid robotics and AI venues:
 
-- **Human-Centric General Physical Intelligence for Agile Manufacturing Automation** — *Advanced Engineering Informatics* (Elsevier)
-- **Learning Skills From Demonstrations: A Trend From Motion Primitives to Experience Abstraction** — *IEEE Transactions on Cognitive and Developmental Systems*
-- **Learning Grasping Strategies for a Soft Non-Anthropomorphic Hand from Human Demonstrations** — *IEEE RO-MAN*
+- **[Human-Centric General Physical Intelligence for Agile Manufacturing Automation](https://sciencedirect.com/science/article/abs/pii/S1474034626002077)** — *Advanced Engineering Informatics* (Elsevier) · [free preprint](https://arxiv.org/abs/2508.11960)
+- **[Learning Skills From Demonstrations: A Trend From Motion Primitives to Experience Abstraction](https://doi.org/10.1109/TCDS.2023.3296166)** — *IEEE Transactions on Cognitive and Developmental Systems* · [free preprint](https://arxiv.org/abs/2210.08060)
+- **[Learning Grasping Strategies for a Soft Non-Anthropomorphic Hand from Human Demonstrations](https://ieeexplore.ieee.org/document/9900669/)** — *IEEE RO-MAN*
 
 ---
 
@@ -50,4 +50,3 @@ Peer-reviewed work with international collaborators, in solid robotics and AI ve
 ## 📫 Get in touch
 
 📧 realmehrdadtavassoli@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/mehrdad-tavassoli)
-
