@@ -1,16 +1,53 @@
-## Hi there 👋
+# Hi, I'm Mehrdad 👋
 
-<!--
-**MehrdadTavassoli/MehrdadTavassoli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a robotics researcher based in Genova, Italy, working at the intersection of reinforcement learning, robot manipulation, and embodied AI — open to postdoc and industry roles across Europe.
 
-Here are some ideas to get you started:
+I did my PhD in robotics at the Italian Institute of Technology, supervised by Prof. Domenico Prattichizzo (degree from the University of Pisa). Most of it came down to a stubborn problem: getting robots to grasp things reliably when they've only seen a handful of examples to learn from — turns out that's much harder than it sounds. Along the way I picked up a visiting research stint at Idiap in Switzerland, an earlier internship back at IIT, and an M.Sc. in Mechatronics from Politecnico di Torino. Most recently, as a postdoc at CNR, I split my time between reinforcement learning for autonomous vehicle control and figuring out how well vision-language(-action) models actually hold up outside a demo reel.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+What I like most is the full loop: design a controlled scenario, watch a learned system behave in it, figure out *why* it does what it does, and push it toward something you'd actually trust.
+
+---
+
+## 🚀 What I've been building
+
+- **SWAMP RL Controller** ([SWAMP_RL](https://github.com/MehrdadTV68/SWAMP_RL)) — A deep-RL controller for a real autonomous surface vehicle (built with CNR-INM / DITEN-Unige) that learns to run a full trajectory — straight legs, sideways "crab" motion, in-place turns — replacing an older hand-coded controller. The RL side runs in Python (Stable-Baselines3: SAC/PPO/TD3), talking over a live socket to a MATLAB/Simulink physics simulation, with a reward function built to keep transitions smooth and the vehicle safely clear of the walls. Comes with a full test suite and a written technical report — because "trust me, it works" isn't a great engineering standard.
+
+- **Learning-Based Grasping & Manipulation** — my PhD work at IIT, under Prof. Prattichizzo: getting robots to grasp reliably from a handful of human demonstrations, even when training data is scarce.
+
+- **VLM / VLA Evaluation** — my focus during my postdoc at CNR: putting vision-language(-action) systems through controlled simulated scenarios to understand where they're reliable, where they're not, and whether they're ready for the real world.
+
+---
+
+## 📄 Publications
+
+Peer-reviewed work with international collaborators, in solid robotics and AI venues:
+
+- **Human-Centric General Physical Intelligence for Agile Manufacturing Automation** — *Advanced Engineering Informatics* (Elsevier)
+- **Learning Skills From Demonstrations: A Trend From Motion Primitives to Experience Abstraction** — *IEEE Transactions on Cognitive and Developmental Systems*
+- **Learning Grasping Strategies for a Soft Non-Anthropomorphic Hand from Human Demonstrations** — *IEEE RO-MAN*
+
+---
+
+## 🧰 Stack
+
+**Languages** Python · C++ / C · MATLAB / Simulink
+**ML & RL** PyTorch · TensorFlow · Stable-Baselines3 · Gymnasium
+**Robotics** ROS · OpenCV
+**Tools** Git · LaTeX · Ubuntu Linux
+
+---
+
+## 🎓 A quick timeline
+
+- **Postdoctoral Researcher** — Consiglio Nazionale delle Ricerche (CNR), Genoa
+- **PhD, Robotics** — research at IIT, degree from University of Pisa, supervised by Prof. Domenico Prattichizzo
+- **Visiting Researcher** — Idiap Research Institute, Switzerland
+- **Research Intern** — Italian Institute of Technology (IIT), Genoa
+- **M.Sc., Mechatronics Engineering** — Politecnico di Torino
+
+---
+
+## 📫 Get in touch
+
+📧 realmehrdadtavassoli@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/mehrdad-tavassoli)
+
