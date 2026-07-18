@@ -49,4 +49,8 @@ Peer-reviewed work with international collaborators, in solid robotics and AI ve
 
 ## 📫 Get in touch
 
-📧 realmehrdadtavassoli@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/mehrdad-tavassoli)
+## 📫 Get in touch
+
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:realmehrdadtavassoli@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mehrdad-tavassoli)
+[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?style=flat&logo=googlescholar&logoColor=white)](https://scholar.google.it/citations?hl=en&user=29VoHY8AAAAJ)
