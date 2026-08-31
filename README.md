@@ -10,7 +10,7 @@ What I like most is the full loop: design a controlled scenario, watch a learned
 
 ## 🚀 What I've been building
 
-- **SWAMP RL Controller** ([SWAMP_RL](https://github.com/MehrdadTV68/SWAMP_RL)) — A deep-RL controller for a real autonomous surface vehicle (built with CNR-INM / DITEN-Unige) that learns to run a full trajectory — straight legs, sideways "crab" motion, in-place turns — replacing an older hand-coded controller. The RL side runs in Python (Stable-Baselines3: SAC/PPO/TD3), talking over a live socket to a MATLAB/Simulink physics simulation, with a reward function built to keep transitions smooth and the vehicle safely clear of the walls. Comes with a full test suite and a written technical report — because "trust me, it works" isn't a great engineering standard.
+- **SWAMP RL Controller** ([SWAMP_RL](https://github.com/MehrdadTV68/SWAMP_RL)) — A deep-RL controller for a real autonomous surface vehicle (built with CNR-INM / DITEN-Unige) that learns to run a full trajectory — straight legs, sideways "crab" motion, in-place turns — replacing an older hand-coded controller. The RL side runs in Python (Stable-Baselines3: SAC/PPO/TD3), talking over a live socket to a MATLAB/Simulink physics simulation, with a reward function built to keep transitions smooth and the vehicle safely clear of the walls.
 
 - **Learning-Based Grasping & Manipulation** — my PhD work at IIT, under Prof. Prattichizzo: getting robots to grasp reliably from a handful of human demonstrations, even when training data is scarce.
 
